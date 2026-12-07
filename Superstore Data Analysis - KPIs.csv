@@ -1,0 +1,27 @@
+HEADLINE KPIs | SUPERSTORE SALES,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+FIRST ORDER DATE,,,LAST ORDER DATE,,,TOTAL SALES,,,TOTAL PROFIT
+03-01-2014,,,30-12-2017,,,"$2,296,919.49",,,"$286,409.08"
+,,,,,,,,,
+,,,,,,,,,
+UNITS SOLD,,,DISTINCT ORDERS,,,AVG ORDER VALUE,,,DISTINCT CUSTOMERS
+"37,871 ",,,5009,,,$458.56,,,793
+,,,,,,,,,
+,,,,,,,,,
+PROFIT MARGIN,,,AVG ORDER PROFIT,,,AVG DISCOUNT,,,AVG SHIP DAYS
+12.47%,,,$57,,,15.62%,,,3.96 
+,,,,,,,,,
+,,,,,,,,,
+AVG PROFIT PER ORDER,,,,,,,,,
+$57.18,,,,,,,,,
+,,,,,,,,,
+Order Lines,,9993,,,,,,,
+Lines per order,,2.00,,,,,,,
+Orders per customer,,6.32,,,,,,,
+Percentage lines discounted,,52.0%,,,,,,,
+Loss-making lines,,1870,,,,,,,
+% lines loss-making,,18.7%,,,,,,,
+Total of loss-making lines,,"-$156,119",,,,,,,
+Total gain on profitable lines,,"$442,528",,,,,,,
