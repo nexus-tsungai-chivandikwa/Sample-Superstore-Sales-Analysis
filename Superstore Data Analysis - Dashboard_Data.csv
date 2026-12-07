@@ -1,0 +1,31 @@
+KPI ANALYSIS,,,,,,,,,,
+DYNAMIC PERFORMANCE SUMMARY,,,,,,,,,,
+KPI,Value,,,Category Analysis,,,,Segment Analysis,,
+Total Sales,2296919.488,,,Category,Sales,Profit,,Segment,Sales,Profit
+Total Profit,286409.0805,,,Furniture,"$741,718","$18,463",,Consumer,"$1,161,401","$134,119"
+Profit Margin,12.47%,,,Office Supplies,"$719,047","$122,491",,Corporate,"$706,146","$91,979"
+Quantity Sold,"37,871 ",,,Technology,"$836,154","$145,455",,Home Office,"$429,372","$60,311"
+Distinct Orders,"5,009 ",,,,,,,,,
+Distinct Customers,793,,,,,,,,,
+Avg Order Value,$458.56,,,Region Analysis,,,,Year Analysis,,
+Avg Discount,15.62%,,,Region,Sales,Profit,,Year,Sales,Profit
+Avg Shipping Days,3.96,,,Central,"$501,240","$39,706",,2014,"$483,966","$49,556"
+,,,,East,"$678,500","$91,535",,2015,"$470,533","$61,619"
+,,,,South,"$391,722","$46,749",,2016,"$609,206","$81,795"
+,,,,West,"$725,458","$108,418",,2017,"$733,215","$93,439"
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,State Analysis,,,,Monthly Analysis,,
+,,,,State,Sales,Profit,,Month,Sales,Profit
+,,,,California,"$457,687.6","$76,381.4",,1,"$94,925","$9,134"
+,,,,New York,"$310,876.3","$74,038.5",,2,"$59,751","$10,295"
+,,,,Texas,"$170,188.0","-$25,729.4",,3,"$205,005","$28,595"
+,,,,Washington,"$138,641.3","$33,402.7",,4,"$137,481","$11,599"
+,,,,Pennsylvania,"$116,511.9","-$15,560.0",,5,"$155,029","$22,411"
+,,,,Florida,"$89,473.7","-$3,399.3",,6,"$152,719","$21,286"
+,,,,Illinois,"$80,166.1","-$12,607.9",,7,"$147,238","$13,833"
+,,,,Ohio,"$77,976.8","-$16,959.3",,8,"$159,044","$21,777"
+,,,,Michigan,"$76,269.6","$24,463.2",,9,"$307,650","$36,857"
+,,,,Virginia,"$70,636.7","$18,598.0",,10,"$200,323","$31,784"
+,,,,,,,,11,"$352,461","$35,468"
+,,,,,,,,12,"$325,294","$43,369"
