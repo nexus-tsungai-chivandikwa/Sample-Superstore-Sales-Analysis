@@ -1,0 +1,38 @@
+CUSTOMER SEGMENTS AND CUSTOMER BEHAVIOUR,,,,,,,,,,,
+"Who buys, how often, and who is actually profitable?",,,,,,,,,,,
+,,,,,,,,,,,
+SEGMENT SUMMARY,,,,,,,,,,,
+Segment,Sales,Profit,Orders,Customers,Units Sold,Avg Order Value,Orders/Customer,Avg Discount,% Sales,Profit Margin,
+Consumer,"$1,161,401","$134,119","2,586 ",409 ,"19,521 ",$449.11,6.3,15.8%,50.6%,11.5%,
+Corporate,"$706,146","$91,979","1,514 ",236 ,"11,608 ",$466.41,6.4,15.8%,30.7%,13.0%,
+Home Office,"$429,372","$60,311",909 ,148 ,"6,742 ",$472.36,6.1,14.7%,18.7%,14.0%,
+Total,"$2,296,919.49","$286,409.08",5009,793,37871,$458.56,18.87988452,15.6%,100.0%,12.5%,
+,,,,,,,,,,,
+,,,,,,,,,,,
+TOP 10 CUSTOMERS BY SALES,,,,,,,TOP 10 CUSTOMERS BY PROFIT,,,,
+Rank,Name,Sales,Profit,Orders,,,Rank,Name,Profit,Sales,Orders
+4,Sean Miller,"$25,043","-$1,981",5,,,1,Tamara Chand,"$8,981","$19,052",5
+5,Tamara Chand,"$19,052","$8,981",5,,,2,Raymond Buch,"$6,976","$15,117",6
+6,Raymond Buch,"$15,117","$6,976",6,,,3,Sanjit Chand,"$5,757","$14,142",9
+7,Tom Ashbrook,"$14,596","$4,704",4,,,4,Hunter Lopez,"$5,622","$12,873",6
+8,Adrian Barton,"$14,474","$5,445",10,,,5,Adrian Barton,"$5,445","$14,474",10
+9,Ken Lonsdale,"$14,175",$807,12,,,6,Tom Ashbrook,"$4,704","$14,596",4
+10,Sanjit Chand,"$14,142","$5,757",9,,,7,Christopher Martinez,"$3,900","$8,954",4
+11,Hunter Lopez,"$12,873","$5,622",6,,,8,Keith Dawkins,"$3,039","$8,181",12
+12,Sanjit Engle,"$12,209","$2,651",11,,,9,Andy Reiter,"$2,885","$6,608",6
+13,Christopher Conant,"$12,129","$2,177",5,,,10,Daniel Raglin,"$2,869","$8,351",8
+,,,,,,,,,,,
+,,,,,,,,,,,
+CUSTOMER BEHAVIOUR,,,,,,,,,,,
+Metric,,,Value,,,,,,,,
+Total customers,,,793,,,,,,,,
+Customers with exactly 1 order,,,12,,,,,,,,
+Repeat customers (2+ orders,,,781,,,,,,,,
+Repeat Custoer Rate,,,98.5%,,,,,,,,
+Average orders per customer,,,6.32,,,,,,,,
+Median orders per customer,,,6,,,,,,,,
+Most orders by one customer,,,17,,,,,,,,
+Average lifetime sales per customer (4year sales),,,"$2,896",,,,,,,,
+Customers with negative lifetime profit,,,155,,,,,,,,
+% customers with negative lifetime profit,,,19.5%,,,,,,,,
+Total lifetime loss of those customers,,,"-$71,212",,,,,,,,

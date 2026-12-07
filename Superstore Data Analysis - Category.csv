@@ -1,0 +1,61 @@
+CATEGORY AND SUB-CATEGORY PERFORMANCE,,,,,,,
+"Which products make money, and which ones only add volumes?",,,,,,,
+,,,,,,,
+CATEGORY SUMMARY,,,,,,,
+Category,Sales,Profit,Units Sold,Avg Discount,% Sales,% Profit,Margin
+Technology,"$836,154.03","$145,455","6,939",13.2%,36.4%,50.8%,17.4%
+Office Supplies,"$719,047.03","$122,491","22,906",15.7%,31.3%,42.8%,17.0%
+Furniture,"$741,718.42","$18,463","8,026",17.4%,32.3%,6.4%,2.5%
+Total,"$2,296,919.49","$286,409.08",37871,15.6%,100.0%,100.0%,12.5%
+,,,,,,,
+,,,,,,,
+SUB-CATEGORY BY PROFIT,,,,,,,
+Category,Sub-Category,Sales,Profit,Units Sold,Avg Discount,Profit Rank,Margin
+Technology,Copiers,"$149,528.03","$55,617.82",234 ,16.2%,1,37.2%
+Technology,Phones,"$330,007.05","$44,515.73","3,289 ",15.5%,2,13.5%
+Technology,Accessories,"$167,380.32","$41,936.64","2,976 ",7.8%,3,25.1%
+Office Supplies,Paper,"$78,479.21","$34,053.57","5,178 ",7.5%,4,43.4%
+Office Supplies,Binders,"$203,412.73","$30,221.76","5,974 ",37.2%,5,14.9%
+Furniture,Chairs,"$328,167.73","$26,602.23","2,354 ",17.0%,6,8.1%
+Office Supplies,Storage,"$223,843.61","$21,278.83","3,158 ",7.5%,7,9.5%
+Office Supplies,Appliances,"$107,532.16","$18,138.01","1,729 ",16.7%,8,16.9%
+Furniture,Furnishings,"$91,705.16","$13,059.14","3,563 ",13.8%,9,14.2%
+Office Supplies,Envelopes,"$16,476.40","$6,964.18",906 ,8.0%,10,42.3%
+Office Supplies,Art,"$27,118.79","$6,527.79","3,000 ",7.5%,11,24.1%
+Office Supplies,Labels,"$12,486.31","$5,546.25","1,400 ",6.9%,12,44.4%
+Technology,Machines,"$189,238.63","$3,384.76",440 ,30.6%,13,1.8%
+Office Supplies,Fasteners,"$3,024.28",$949.52,914 ,8.2%,14,31.4%
+Office Supplies,Supplies,"$46,673.54","-$1,189.10",647 ,7.7%,15,-2.5%
+Furniture,Bookcases,"$114,880.00","-$3,472.56",868 ,21.1%,16,-3.0%
+Furniture,Tables,"$206,965.53","-$17,725.48","1,241 ",26.1%,17,-8.6%
+Total,-,"$2,296,919.49","$286,409.08",37871,15.6%,-,12.5%
+,,,,,,,
+,,,,,,,
+PROFIT BY CATEGORY AND YEAR,,,,,,,
+Category,2014,2015,2016,2017,Total,,
+Technology,"$21,493","$33,504","$39,774","$50,684","$145,455",,
+Office Supplies,"$22,593","$25,100","$35,061","$39,737","$122,491",,
+Furniture,"$5,470","$3,015","$6,960","$3,018","$18,463",,
+Total,"$49,556","$61,619","$81,795","$93,439","$286,409",,
+,,,,,,,
+,,,,,,,
+PROFIT MARGIN BY CATEGORY AND YEAR,,,,,,,
+Category,2014,2015,2016,2017,All Years,,
+Technology,12.3%,20.6%,17.6%,18.7%,17.4%,,
+Office Supplies,14.9%,18.3%,19.1%,16.1%,17.0%,,
+Furniture,3.5%,1.8%,3.5%,1.4%,2.5%,,
+All Categories,10.2%,13.1%,13.4%,12.7%,12.5%,,
+,,,,,,,
+,,,,,,,
+PROFIT MARGIN BY CATEGORY AND REGION,,,,,,,
+Category,Central,East,South,West,All Regions,,
+Technology,19.8%,17.9%,13.4%,17.6%,17.4%,,
+Office Supplies,5.3%,20.0%,15.9%,23.8%,17.0%,,
+Furniture,-1.8%,1.5%,5.8%,4.6%,2.5%,,
+All Categories,7.9%,13.5%,11.9%,14.9%,12.5%,,
+,,,,,,,
+,,,,,,,
+Furniture generates a substantial amount of revenue but it has a weak profit margin when compared to the other categories.,,,,,,,
+,,,,,,,
+"Tables, bookcases and supplies and in the red losses, with tables being the ost significant sub-category problem.",,,,,,,
+"It is hard to tell if this is because of excessive discounts, high acquisition costs, shipping costs or a combination of these factors. I would need more data for this analysis.",,,,,,,

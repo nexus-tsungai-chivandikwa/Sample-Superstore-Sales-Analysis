@@ -1,0 +1,27 @@
+SHIPPING,,,,,,,,,,
+Does the delivery mode and therefor speed the customers choose relate to volumes or profitability?,,,,,,,,,,
+N.B No shipping cost data is available,,,,,,,,,,
+,,,,,,,,,,
+SHIP MODE SUMMARY,,,,,,,,,,
+Ship Mode,Order Lines,Orders,% Of Orders,Sales,Profit,Avg Days To Ship,Min Days,Max Days,Avg Discount,Margin
+Same Day,543 ,264 ,5.3%,"$128,363","$15,892",0.04,0,1,15.2%,12.4%
+First Class,"1,538 ",787 ,15.7%,"$351,428","$48,970",2.18,1,4,16.5%,13.9%
+Second Class,"1,945 ",964 ,19.2%,"$459,194","$57,447",3.24,1,5,13.9%,12.5%
+Standard Class,"5,967 ","2,994 ",59.8%,"$1,357,934","$164,101",5.01,3,7,16.0%,12.1%
+Total,"9,993 ","5,009 ",100.0%,"$2,296,919","$286,409",3.96,0,7,15.6%,12.5%
+,,,,,,,,,,
+,,,,,,,,,,
+DAYS-T0-SHIP DISTRIBUTION,,,,,,,,,,
+DAYS-T0-SHIP DISTRIBUTION,Order Lines,% of Lines,Cummulative %,,,,,,,
+0,519 ,5.2%,5.2%,,,,,,,
+1,369 ,3.7%,8.9%,,,,,,,
+2,"1,334 ",13.3%,22.2%,,,,,,,
+3,"1,005 ",10.1%,32.3%,,,,,,,
+4,"2,773 ",27.7%,60.0%,,,,,,,
+5,"2,169 ",21.7%,81.7%,,,,,,,
+6,"1,203 ",12.0%,93.8%,,,,,,,
+7,621 ,6.2%,100.0%,,,,,,,
+Total,"9,993 ",100.0%,-,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+"Standard Class has more volumes, i.e more orders.   Margins  are  however sim il ar,   so  ship mode is not a factor in profit. ",,,,,,,,,,
