@@ -1,0 +1,13 @@
+Step,Final State,Audit reason
+1. Schema normalisation,Standardized title casing,To prevent lookup errors
+2. Date formating,MM-DD-YYYY in DATE format,Enable better reading and time analysis
+3. Added helper columns,,"7 nheper columns added (formula columns, not values) to help answer the business questions"
+a. Processing Time,Integer column,To enable tracking
+b. Year,28 columns total,To enable yearly analysis
+c. Profit Margin,Percentage column,To analyze Stock Keeping Unit profit ranking
+d. Status,String column,To enable profit analysis by comparison
+e. Discount Bracket,Percentage column,To enable discount analysis and see profit leakage
+4 Type change on Sales and Profit columns,$ amounts,Enables calculations
+5. Negative values,Retained,Genuine losses analytically important
+6. Duplicate data,Row 3407 removed from 'Clean'!,Total duplicate across the whole row to row 3408 except for row ID. 100% duplicate likely a double entry.
+7. Calculation lists added,,Needed to rank customers and products
