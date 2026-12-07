@@ -3,7 +3,7 @@
 
 An end-to-end retail sales and profitability analysis designed to identify business performance trends, what drives profitability and opportunities for improvement. 
 
-The peoject uses transactional retail data to investigate sales performance, product catégories, geographical performance, customer segments and their buying behaviour, discounts and shipping.
+The project uses transactional retail data to investigate sales performance, product categories, geographical performance, customer segments and their buying behaviour, discounts and shipping.
 
 ## Business Problem
 Management wants better understanding into sales performance and profitability to support informed decision-making. 
@@ -11,12 +11,12 @@ Management wants better understanding into sales performance and profitability t
 ## Project Objectives 
 • Evaluate overall sales and profitability. 
 • Identify high-performing product categories.
-• Analyse regional performance. 
+• Analyze regional performance. 
 • Understand customer segment contribution to profitability. 
 • Investigate discount effectiveness in boosting profitability. 
 • Examine shipping and its contribution. 
 • Identify sales trends over time. 
-• Develop actiinable recommendations.
+• Develop actionable recommendations.
 
 ## Tools Used
 • Google Sheets
@@ -34,7 +34,7 @@ The project follows the data analytics cycle:
 6. Act
 
 ## Repository Structure
-• 01_Project Documentation
+• 01_Project_Documentation
 • 02_Data
 • 03_Data_Quality
 • 04_Analysis

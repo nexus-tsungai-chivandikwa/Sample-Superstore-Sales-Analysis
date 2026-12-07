@@ -1,0 +1,62 @@
+Scenario
+"I have been hired by the stakeholders of Superstore, a United States retail chain that sells office supplies, furnitue and technology. Sales are up, but their bank account is not really telling the same story. "
+"Are they actually making money? The stakeholders need to know where they are making proit, where they lose it, and what changes they can make within a week."
+Which regions have high revenue but dissapointing margins?
+
+Business Question
+"Superstore is growing in sales, but is its profit also growing? Where are we making money, where are we losing it, and should we stop discounting anything?"
+Profitability
+1. Are the higest-selling products also the most proitable?
+2. Which products generate losses?
+3. Which regions have high revenue but not so great margins?
+Discount
+1. Are higher discounts associated with lower or higher profitability?
+2. Is the business sacrificing profit to generte sales?
+Customer Performance
+1. Which customer segments generate the most profit?
+2. How concentrated is revenue among the top customers?
+3. Are high-value customers also high-profit customers?
+Operational Performance
+1. Which shipping methods are most frequently used?
+2. How long on average does it take to ship orders?
+3. Are there meangful differences between product categoies and shipping methods?
+Management Decisions
+1. Where should they concentrate resources?
+2. Which products need pricing reviews?
+3. Which categories need profitability interventions?
+
+Primary Objective
+Analyse four years of sales data. Evaluate the chain's sales and profitability performance and identify practical opportunities to improve business.
+"1. What are total sales, total profit, total quantities sold and number of distinct orders?"
+2. Which category and sub-category generate most sales?
+3. Which category and sub-category generate the most profit?
+4. Which products generate losses?
+5. Wihich regions and states perform the best and the worst?
+6. Which customer segment contibutes most to sales and profit?
+7. Are sales and profit increasing or decreasing over time?
+8. How are discounts linked to profits?
+3.Which categories and subcategories generate the most profit?
+4. Which categories andsubcategories generate losses?
+5. Which regions and atates performthe best and the worst?
+6. Which customer segments contribute most to salesand profit?
+7. Are salesand profits increasing or descreasing over time?
+8. Are discounts associated with profits? How?
+9. Which shipping modesthe longer shippigg times?
+10. At what discount bracket do sales start to turn to loss?
+"11. What operations rules, pricing caps and inventory adjustments can ecover lost margins?"
+12. Which quarters or seasons matter most?
+"13. What should the business do next, in what order, and how will it know it worked?"
+
+Stakeholders
+CEO
+Area managers
+Sales Department
+Operations/Shipping
+
+Success Criteria
+"Decision-ready answers to each business question, supported by numbers that reconcile to the source data"
+Recpmmendations with an estimated profit ipact and KPIs to track.
+
+Key Assumptions
+1. Currency is in United States Dollars (USD)- US only database.
+2. Profit is the profit per line already calculated by the system

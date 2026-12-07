@@ -1,0 +1,27 @@
+Field,DataType,Meaning,Role,Range
+Row ID,Integer,Transaction line identifier,Primary Key,1 to 9994
+Order ID,String,Order identifier,Order header,CA-YYYY-NNNNNN
+Order Date,Date,Date the order was placed Basis for time analysis,Order header,03-01-2014 t0 30-12-2017
+Ship Date,Date,Date the order was shipped out,Logistics,Ship date after order date
+Ship Mode,String,The shipping service,Logistics,"Standard Class, First Class, Second Class, Same Day"
+Customer ID,String,Customer identifier,Customer,793 unique customers
+Customer Name,String,Customer's name,Customer,Full customer name
+Segment,String,Customer's segment,Customer,"Consumer (52%), Corporate (30%), Home Office (18%)"
+Country,String,Delivery geography by Country,Geography,United States only
+City,String,Delivery geography by City,Geography,"US Delivery location, 531 unique cities"
+State,String,Delivery geography by State,Geography,"US Delivery location, 49 unique states"
+Postal Code,Integer,Postal code,Geography,5-Digit US ZIP code
+Region,String,Sales region,Geography,"4 regions- West, East, Central, South"
+Product ID,String,Product identifier key,Product Stock Keeping Unit,CAT(Category)-SU(Sub-Category)-NNNNNNNN
+Category,String,Product category,Product,"3 categories- Furniture, Office Supplies, Technology"
+Sub-Category,String,Product sub-category,Product,17 sub-categories
+Product Name,String,Product description,Product,Stock Keeping Unit title
+Sales,Numerical ($),Sale amount,Financial,Line net revenue after discount
+Quantity,Integer,Units sold,Financial,"Units ordered on the line, ranging between 1 and 14"
+Discount,Decimal,Discount rate,Financial,Discount rate applied to the line
+Profit,Numerical ($),Profit recorded,Financial,Net profit gain or loss to the line (negative=loss)
+Processing Time,Formula,Time taken from order to shipping,Logistics,"Number of days, ranging between 1 and 7 days"
+Year,Formula,Transaction year of Order Date,Logistics,Ranging from 2014 to 2017
+Proit Margin,Formula,Proit divided by sales of the line,Financial,
+Status,Formula,,Financial,"Profit, Loss, Break Even"
+Discount Bracket,Formula,,Financial,"0%, 1-20%, >20%"
