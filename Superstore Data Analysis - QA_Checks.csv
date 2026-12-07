@@ -1,0 +1,26 @@
+Check,Expected,Actual,Status,Purpose
+Raw file rows all loaded into Raw tab,9994,9994,Pass,Every row is accounted for
+Raw file columns,21,21,,Every column is accounted for
+Clean_Data Row count= raw rows-removed rows,9993,9993,Pass,All rows accounted for- one removed stated in changelog
+Total Sales= raw-removed,"$2,296,919.49","$2,296,919.49",Pass,No sales value altered or lost during cleaning
+Total Profit= raw-removed,"$286,409.08","$286,409.08",Pass,No profit value altered or lost during cleaning
+Total Quantity or units sold= raw-removed,37871,37871,Pass,No quantity was altered or lost during cleaning
+Blank cells (A-U),0,0,Pass,No missing values in the cleaned data
+Ship Date before Order Date,0,0,Pass,Date conversion did not swap day and month
+Postal code not exactly 5 characters,0,0,Pass,No extra digits or leading zeros added
+Sales <=0,0,0,Pass,All sales values are positive
+Quantity <1,0,0,Pass,All quantities are valid
+Discount <0 or >1,0,0,Pass,Discounts recorded are all valid rates
+Duplicate lines remaining,0,0,Pass,No repeated rows remain
+Null Order or Ship date,0,0,Pass,All dates are recorded
+Distinct Orders,5009,5009,Pass,-
+Distinct Customers,793,793,Pass,-
+Ship mode values,4,4,Pass,Check distinct ship modes
+Total Sales check,"$2,296,919.49","$2,296,919.49",Pass,-
+Profit row count,8058,8058,Pass,-
+Loss row count,1870,1870,Pass,-
+Break Even row count,65,65,Pass,-
+Earliest order date,3 January 2014,03-01-2014,Pass,-
+Latest order date,30 December 2017,30-12-2017,Pass,-
+Last ship date,5 January 2018,05-01-2018,Pass,-
+Negative profit records,1870,1870,Pass,-
